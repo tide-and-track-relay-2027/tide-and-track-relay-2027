@@ -7,6 +7,8 @@ Self-intro of relay-2027:naming,5-slot structure,01:10->05:30 relay.No member pr
 
 https://github.com/tide-and-track-relay-2027/tide-and-track-relay-2027 · 显示名 relay-2027
 
+组织主页：https://github.com/tide-and-track-relay-2027
+
 ---
 
 ## 为什么叫这个

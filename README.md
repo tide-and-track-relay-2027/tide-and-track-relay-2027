@@ -1,24 +1,25 @@
 # tide-and-track-relay-2027
 Self-intro of relay-2027:naming,5-slot structure,01:10->05:30 relay.No member profiles.
-#tide-and-track
+# tide-and-track-relay-2027
 这个仓库只做一件事：解释这个组织自己。
 它占用组织设置页唯一的 URL 槽，不挂任何成员的个人主页。
  
 https://github.com/tide-and-track-relay-2027/tide-and-track-relay-2027 · 显示名 relay-2027
 
  
-为什么叫这个
+为什么叫这个?
  
-层	含义
-tide	潮汐，来自队友公开项目里的那条边界线
-track	轨道 / 站台，来自「关站与开站」那套时间比喻
-relay	接力：凌晨🌙1:10 关站前续签，清晨5:30 首班车再上车（有高中生和大学生，寓意高中赛事和大学赛事）
-2027	实践年份；不是单届活动，组织在闭幕之后继续存在
+|层	| 含义|
+|---|---|
+|tide|	潮汐，来自队友公开项目里的那条边界线
+|track|	轨道 / 站台，来自「关站与开站」那套时间比喻
+|relay|	接力：凌晨🌙1:10 关站（寓意成年）前续签，清晨5:30 （寓意高中毕业考试）首班车再上车（有高中生和大学生，寓意高中赛事和大学赛事）
+|2027|	实践年份；不是单届活动，组织在闭幕之后继续存在
  
 长名占网址、短名只做显示：短名好读但容易被抢注或重名，tide-and-track-relay-2027 这种长串几乎不会撞。GitHub 组织网址不可变，所以先把长串占住；display name 留成 relay-2027，随时可改，两层互不牵连。
 
  
-5 个槽，怎么分
+## 5 个槽，怎么分
 设置页一共 5 个可挂链接的槽：URL 1 个 + Social accounts 4 个。
  
 URL            → 本仓库（组织介绍）
